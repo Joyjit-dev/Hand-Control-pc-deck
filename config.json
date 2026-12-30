@@ -1,0 +1,74 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "mirror": true,
+    "model_complexity": 1,
+    "min_detection_confidence": 0.55,
+    "min_tracking_confidence": 0.55
+  },
+  "control": {
+    "enabled_on_start": true,
+    "smoothing": 0.45,
+    "active_region": { "x": [0.15, 0.85], "y": [0.15, 0.75] },
+    "click_distance": 0.42,
+    "scroll_speed": 14.0,
+    "hold_time": 1.2,
+    "gesture_cooldown": 2.5,
+    "screen_width": 0,
+    "screen_height": 0
+  },
+  "voice": {
+    "enabled": true,
+    "sample_rate": 16000,
+    "min_confidence": 0.7,
+    "send_words": ["zebra push"],
+    "model_dir": ""
+  },
+  "actions": {
+    "point": "move",
+    "pinch": "left_click",
+    "pinch_middle": "right_click",
+    "fist": "drag",
+    "v_sign": "scroll",
+    "palm3": "open_app:browser",
+    "palm4": "open_app:terminal",
+    "palm5": "open_app:files",
+    "pinky": "hotkey:win+d",
+    "thumbs_up": "toggle",
+    "both_v_sign": "open_app:vscode"
+  },
+  "apps": {
+    "browser": {
+      "windows": "start chrome",
+      "darwin": "open -a 'Google Chrome'",
+      "linux": "xdg-open https://www.google.com"
+    },
+    "terminal": {
+      "windows": "start wt",
+      "darwin": "open -a Terminal",
+      "linux": "x-terminal-emulator"
+    },
+    "files": {
+      "windows": "explorer .",
+      "darwin": "open .",
+      "linux": "xdg-open ."
+    },
+    "editor": {
+      "windows": "start code",
+      "darwin": "open -a 'Visual Studio Code'",
+      "linux": "code"
+    },
+    "vscode": {
+      "windows": "start code",
+      "darwin": "open -a 'Visual Studio Code'",
+      "linux": "code"
+    },
+    "notes": {
+      "windows": "start notepad",
+      "darwin": "open -a Notes",
+      "linux": "gedit"
+    }
+  }
+}
